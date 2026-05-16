@@ -1,0 +1,1 @@
+gcc -o debug.exe -g -D DEBUG -D M_ENGINE_DEBUG_MODE main.c m_engine/m_engine_backend.c -lglfw3 -lgdi32 -luser32 -luser32 C:\VulkanSDK\1.3.290.0\Lib\vulkan-1.lib -IC:\VulkanSDK\1.3.290.0\Include -fopenmp
